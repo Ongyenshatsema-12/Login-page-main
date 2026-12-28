@@ -14,6 +14,7 @@ body {
   background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
   flex-direction:column;
   margin:0;
+  flex-direction:column;
   
 
 }
