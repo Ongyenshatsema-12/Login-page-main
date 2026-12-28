@@ -12,6 +12,10 @@ body {
   align-items: center;
   padding: 20px;
   background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  flex-direction:column;
+  margin:0;
+  
+
 }
 
 .info-box {
